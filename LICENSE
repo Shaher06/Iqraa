@@ -1,0 +1,23 @@
+IQRAA Proprietary License
+
+Copyright (c) 2026 Shaher. All rights reserved.
+
+IQRAA, including its installer, application binaries, documentation,
+screenshots and branding, is proprietary. It is not open-source software.
+
+Without prior written permission from the copyright holder, you may not:
+  1. use the software other than to evaluate it on your own computer;
+  2. copy, redistribute, sell, rent or sublicense it;
+  3. modify, decompile, disassemble or reverse engineer it, except to the
+     extent that applicable law or a third-party license expressly permits;
+  4. remove or alter copyright or license notices.
+
+Use in an institution's daily operations requires written permission.
+
+Third-party components included with the software are governed by their own
+licenses (see THIRD_PARTY_NOTICES.md). Nothing here limits rights granted by
+those licenses, or by the GitHub Terms of Service for content on GitHub.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE EXTENT
+PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM, DATA LOSS
+OR OTHER DAMAGE ARISING FROM THE SOFTWARE OR ITS USE.
